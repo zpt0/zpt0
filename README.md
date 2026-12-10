@@ -34,7 +34,7 @@ I build whatever I feel like building - no niche, no roadmap.<br><br>Most of it 
 <a href="https://github.com/zpt0">
 <img src="https://img.shields.io/badge/github-000000?style=for-the-badge&logo=github&logoColor=white" alt="github" />
 </a>
-<a href="https://discord.gg/MKU8zvHBBJ">
+<a href="https://discord.gg/z6EAqeK48p">
 <img src="https://img.shields.io/badge/discord-000000?style=for-the-badge&logo=discord&logoColor=white" alt="discord" />
 </a>
 <a href="mailto:zpt0.connect@outlook.com">
